@@ -1,5 +1,18 @@
 # Virtual Devices
 
-Welcome to the Virtual Devices manual. This Wiki will cover setup, supported features, Flow examples, and troubleshooting.
+Make a Homey device that represents a switch, a sensor value, or a mode without buying another piece of hardware. A virtual device stores a state in Homey; it does not operate a real device until you connect it with a Flow.
 
-[Install the app](https://homey.app/a/com.arjankranenburg.virtual/).
+## I want to…
+
+| Task | Start here |
+| --- | --- |
+| Install the app and add my first device | [Getting started](Getting-started) |
+| Make a virtual switch, thermostat or sensor | [Device](Device) |
+| Make a holiday or away switch | [Mode](Mode) |
+| Copy a temperature or build a Flow | [Examples](Examples) |
+| Find a particular Flow card | [Flow cards](Flows) |
+| Fix a problem | [Troubleshooting](Troubleshooting) |
+
+[Install Virtual Devices](https://homey.app/a/com.arjankranenburg.virtual/) (app ID `com.arjankranenburg.virtual`). The manifest requires Homey software 5.0.0 or later. Availability depends on your Homey and App Store.
+
+The [community topic](https://community.homey.app/t/virtual-devices/1723) and [original guide](https://arjankranenburg.github.io/virtual-devices/) contain historical examples; use this Wiki for the current source behavior. [Report an issue](https://github.com/Qluster-IT/nl.qluster-it.VirtualDevices/issues).

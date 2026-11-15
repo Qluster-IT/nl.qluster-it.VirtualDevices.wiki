@@ -1,0 +1,17 @@
+**Virtual Devices**
+
+- [Home](Home)
+- [Getting started](Getting-started)
+- [Devices](Devices)
+  - [Device](Device)
+    - [Flowcards](Device-Flowcards)
+      - [Triggers](Device-Flowcards-Triggers)
+      - [Actions](Device-Flowcards-Actions)
+  - [Mode](Mode)
+    - [Flowcards](Mode-Flowcards)
+      - [Triggers](Mode-Flowcards-Triggers)
+      - [Actions](Mode-Flowcards-Actions)
+- [Flows](Flows)
+  - [App triggers](Flows-Triggers)
+- [Examples](Examples)
+- [Troubleshooting](Troubleshooting)
