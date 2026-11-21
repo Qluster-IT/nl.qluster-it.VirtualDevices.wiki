@@ -16,6 +16,6 @@ A Mode has one `onoff` capability. Each Mode is independent; turning Holiday on 
 
 ## Use it in Flows
 
-Use Homey's standard on/off device conditions or actions when available. The app's [Mode triggers](Mode-Flowcards-Triggers) react to control changes. The two [no-trigger actions](Mode-Flowcards-Actions) set the state without explicitly firing those custom triggers. They only write when the requested state differs, and the write is asynchronous; do not assume completion ordering or use a custom Mode trigger as confirmation of a no-trigger action.
+Use Homey's standard on/off device conditions or actions when available. The app's [Mode triggers](Mode-Flowcards-Triggers) react to control changes. The two [no-trigger actions](Mode-Flowcards-Actions) set the state without explicitly firing those custom triggers. They only write when the requested state differs and wait for that write; a failed write fails the action. Do not use a custom Mode trigger as confirmation of a no-trigger action.
 
 For a practical holiday switch see [Examples](Examples#use-a-holiday-mode).

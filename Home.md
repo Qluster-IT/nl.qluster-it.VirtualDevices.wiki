@@ -8,6 +8,7 @@ Make a Homey device that represents a switch, a sensor value, or a mode without 
 | --- | --- |
 | Install the app and add my first device | [Getting started](Getting-started) |
 | Make a virtual switch, thermostat or sensor | [Device](Device) |
+| Edit a device or configure Energy and camera options | [Device settings](Device-Settings) |
 | Make a holiday or away switch | [Mode](Mode) |
 | Copy a temperature or build a Flow | [Examples](Examples) |
 | Find a particular Flow card | [Flow cards](Flows) |

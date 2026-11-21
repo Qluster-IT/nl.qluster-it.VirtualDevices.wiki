@@ -9,7 +9,7 @@
 3. Put the source reading token in **Value** and verify that the source trigger actually runs. Test once with a simple compatible number such as `21.5`.
 4. Check type, range, units and temperature step. Homey can reject an incompatible value. Check the Flow's error and then retry.
 
-Use plain decimal values with a dot, for example `21.5`, not a value with units appended. Blank or unusually formatted numeric text can be parsed unexpectedly; the action does not validate the input format before conversion.
+Prefer the numeric capability action for numbers. For the sensor-value actions, use plain decimal values with a dot, for example `21.5`, without units. Blank values are rejected; unusually formatted numeric text can still be converted unexpectedly.
 
 A [community discussion](https://community.homey.app/t/virtual-device-problem-value-from-solar-battery-not-updating/116799/2) illustrates this mix-up; its suggested spelling is not authoritative. Select the actual capability ID from Homey.
 
@@ -19,7 +19,15 @@ Make sure the trigger is for the intended Device or Mode and the control actuall
 
 ## Temperature is rejected or rounded
 
-Check whether you selected measured temperature or target temperature. They are different capabilities. Review target minimum, maximum and step in pairing and use a value inside the supported range and aligned with its step. A 0.5 step may require values such as 21.0 or 21.5. Measured-temperature decimals affect presentation; do not assume they change the underlying sensor's precision. See [Device temperature options](Device#temperature-options).
+Check whether you selected measured temperature or target temperature. They are different capabilities. Review target minimum, maximum and step in pairing or Repair and use a value inside the supported range and aligned with its step. A 0.5 step may require values such as 21.0 or 21.5. Measured-temperature decimals affect presentation; do not assume they change the underlying sensor's precision. See [Device capability options](Device#capability-options).
+
+## Repair reports an error
+
+Check the selected capabilities and option values. Keep at least one capability selected. A failed save can have applied some changes already: reopen the device and inspect its class, capabilities and options before trying again. After changing an editable icon, restart Homey to see it. See [Device settings](Device-Settings).
+
+## Camera image or video is missing
+
+Check that the Device uses the Camera or Doorbell class and that Homey can reach the source URL. Image URLs require HTTP or HTTPS and images must not exceed 5 MB. Video availability depends on the Homey. After clearing a snapshot or video, Homey may show an empty camera panel until the app restarts. See [Device settings](Device-Settings#camera-and-speaker-media).
 
 ## A real device does not respond
 

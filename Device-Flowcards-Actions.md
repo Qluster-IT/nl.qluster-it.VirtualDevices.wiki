@@ -4,6 +4,10 @@
 
 | Card | Purpose |
 | --- | --- |
+| [Set a numeric capability value](Device-Flowcards-Actions-set-capability-number) | Set a number. |
+| [Set a yes/no capability value](Device-Flowcards-Actions-set-capability-boolean) | Set a true or false value. |
+| [Set a text capability value](Device-Flowcards-Actions-set-capability-string) | Set text without numeric conversion. |
+| [Set a capability choice](Device-Flowcards-Actions-set-capability-enum) | Choose an allowed value. |
 | [Set a virtual sensor value (text)](Device-Flowcards-Actions-set-sensor-value) | Set a capability using its typed ID. |
 | [Set a virtual sensor value (select)](Device-Flowcards-Actions-set-sensor-value-oc) | Set a capability selected from the device list. |
 | [Set album art from image tag](Device-Flowcards-Actions-set-album-image-token) | Copy album art from an image Flow token to a Speaker. |

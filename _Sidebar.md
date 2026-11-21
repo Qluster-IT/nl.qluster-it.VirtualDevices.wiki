@@ -4,6 +4,7 @@
 - [Getting started](Getting-started)
 - [Devices](Devices)
     - [Device](Device)
+        - [Settings and Repair](Device-Settings)
         - [Capability presets](Device-capability-presets)
         - [Flowcards](Device-Flowcards)
             - [Triggers](Device-Flowcards-Triggers)

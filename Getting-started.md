@@ -11,7 +11,7 @@ Install [Virtual Devices](https://homey.app/a/com.arjankranenburg.virtual/) on a
 1. In Homey, add a device, choose **Virtual Devices**, then **Device**, and start pairing.
 2. Enter a recognizable name, such as **Test switch**. Choose a built-in icon or upload an SVG icon and save it.
 3. Choose a device class such as **Socket**. A class describes the kind of device Homey should display; it does not connect hardware.
-4. On the capabilities screen, confirm **On/Off** is selected, then finish adding the device. Capabilities are the controls and values a device exposes.
+4. On the capabilities screen, confirm **On/Off** is selected, then choose **Next**. Review the options and select **Add Device**. Capabilities are the controls and values a device exposes.
 5. Open the new device and switch it on and off. Its displayed state should change. No physical appliance changes by itself.
 
 ![The New Device dialog with Virtual Devices listed under Your Brands](images/getting-started-add-device.png)

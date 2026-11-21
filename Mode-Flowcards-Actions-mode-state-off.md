@@ -8,7 +8,7 @@ Card ID: `mode_state_off`.
 
 ## Arguments, tokens and behavior
 
-Select a Mode. There are no output tokens. If already off, this does nothing. Otherwise the app starts an asynchronous `onoff` write without explicitly firing its custom Mode triggers. The action returns before the write completes and logs write errors, so do not use the action result as proof that the state has already changed.
+Select a Mode. There are no output tokens. If already off, this does nothing. Otherwise the app waits for the `onoff` write without explicitly firing its custom Mode triggers. A failed write fails the action.
 
 ## Example
 
