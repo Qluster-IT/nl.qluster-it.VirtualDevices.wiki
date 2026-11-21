@@ -4,9 +4,6 @@
 
 These are the app's active cards. Homey may also offer standard cards for a device's selected capabilities; those are provided by Homey.
 
-![The HP2023 Flows page](images/flows-overview.png)
-
-*The app folders in the Flows screen provide access to Virtual Devices cards and examples.*
 
 ## App flowcards
 
