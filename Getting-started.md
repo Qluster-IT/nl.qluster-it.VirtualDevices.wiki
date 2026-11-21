@@ -14,9 +14,9 @@ Install [Virtual Devices](https://homey.app/a/com.arjankranenburg.virtual/) on a
 4. On the capabilities screen, confirm **On/Off** is selected, then finish adding the device. Capabilities are the controls and values a device exposes.
 5. Open the new device and switch it on and off. Its displayed state should change. No physical appliance changes by itself.
 
-![The New Device menu on HP2023](images/getting-started-add-device.png)
+![The New Device dialog with Virtual Devices listed under Your Brands](images/getting-started-add-device.png)
 
-*Choose New Device, then select Virtual Devices and the Device or Mode type.*
+*In the New Device dialog, select Virtual Devices under Your Brands.*
 
 ![The Virtual Devices types in the New Device dialog](images/getting-started-virtual-devices.png)
 

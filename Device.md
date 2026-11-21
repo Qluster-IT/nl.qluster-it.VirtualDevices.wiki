@@ -4,7 +4,7 @@
 
 ![Select one or more capabilities for a virtual Sensor](images/device-pairing-capabilities.png)
 
-*The pairing capabilities screen for a Sensor initially selects Temperature, Humidity and Battery.*
+*Temperature and Humidity are selected on the Sensor capabilities screen. Scroll to see the remaining choices.*
 
 ## Contents
 
@@ -21,9 +21,9 @@
 3. Review the suggested capabilities and the additional list. Select the values and controls you need; deselect those you do not.
 4. If temperature options appear, review them before finishing. Complete pairing, then open the device to check its controls.
 
-![The Device pairing introduction screen](images/device-pairing-connect.png)
+![The Device pairing name screen](images/device-pairing-connect.png)
 
-*The Device pairing flow starts with a confirmation screen, followed by name, icon and class choices.*
+*Enter a name and select Continue to choose an icon.*
 
 The SVG upload screen limits the encoded image to about 1,048,000 characters. Use a simple SVG and avoid personal information in it. The icon is decorative: it does not change the device's behavior.
 
