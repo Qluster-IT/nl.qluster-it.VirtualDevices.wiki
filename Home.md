@@ -15,4 +15,4 @@ Make a Homey device that represents a switch, a sensor value, or a mode without 
 
 [Install Virtual Devices](https://homey.app/a/com.arjankranenburg.virtual/) (app ID `com.arjankranenburg.virtual`). The manifest requires Homey software 5.0.0 or later. Availability depends on your Homey and App Store.
 
-The [community topic](https://community.homey.app/t/virtual-devices/1723) and [original guide](https://arjankranenburg.github.io/virtual-devices/) contain historical examples; use this Wiki for the current source behavior. [Report an issue](https://github.com/Qluster-IT/nl.qluster-it.VirtualDevices/issues).
+The [community topic](https://community.homey.app/t/virtual-devices/1723) and [original guide](https://arjankranenburg.github.io/virtual-devices/) contain older examples. Use this Wiki for the current app behavior. [Report an issue](https://github.com/Qluster-IT/nl.qluster-it.VirtualDevices/issues).

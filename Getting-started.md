@@ -14,6 +14,14 @@ Install [Virtual Devices](https://homey.app/a/com.arjankranenburg.virtual/) on a
 4. On the capabilities screen, confirm **On/Off** is selected, then finish adding the device. Capabilities are the controls and values a device exposes.
 5. Open the new device and switch it on and off. Its displayed state should change. No physical appliance changes by itself.
 
+![The New Device menu on HP2023](images/getting-started-add-device.png)
+
+*Choose New Device, then select Virtual Devices and the Device or Mode type.*
+
+![The Virtual Devices types in the New Device dialog](images/getting-started-virtual-devices.png)
+
+*Choose Device for configurable capabilities or Mode for a single on/off state.*
+
 The available classes and capabilities depend on Homey and its version. The class presets select different defaults; check them before finishing. To connect a real device, create a Flow with an appropriate trigger and a real-device action. Test the Flow with safe equipment.
 
 ## Next steps

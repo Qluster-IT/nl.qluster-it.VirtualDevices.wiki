@@ -2,9 +2,9 @@
 
 [Home](Home) > [Devices](Devices) > Device
 
-![Device pairing artwork](images/virtual_switch.png)
+![Select one or more capabilities for a virtual Sensor](images/device-pairing-capabilities.png)
 
-*The app's Device artwork, not a screenshot of the current pairing screens.*
+*The pairing capabilities screen for a Sensor initially selects Temperature, Humidity and Battery.*
 
 ## Contents
 
@@ -20,6 +20,10 @@
 2. Enter a name, choose a built-in icon or upload an SVG, and choose a class.
 3. Review the suggested capabilities and the additional list. Select the values and controls you need; deselect those you do not.
 4. If temperature options appear, review them before finishing. Complete pairing, then open the device to check its controls.
+
+![The Device pairing introduction screen](images/device-pairing-connect.png)
+
+*The Device pairing flow starts with a confirmation screen, followed by name, icon and class choices.*
 
 The SVG upload screen limits the encoded image to about 1,048,000 characters. Use a simple SVG and avoid personal information in it. The icon is decorative: it does not change the device's behavior.
 
@@ -40,7 +44,7 @@ The pairing presets are:
 | Solar panel | `measure_power` |
 | Vacuum cleaner | `vacuumcleaner_state` |
 | Camera | `alarm_motion` |
-| Sensor | None; select at least the capabilities you need. |
+| Sensor | `measure_temperature`, `measure_humidity`, `measure_battery` |
 
 Other classes have no app preset. The list also suggests class-specific options, including dimming, power, alarms, window controls, speaker controls and sensor measurements. The [Homey capability reference](https://apps.developer.homey.app/the-basics/devices/capabilities) explains standard capability IDs and types. A class and icon do not provide real measurements: supply values through a Flow.
 

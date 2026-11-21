@@ -86,7 +86,7 @@ These are the app's class-specific pairing suggestions. Homey's available classe
 
 ### sensor
 
-- Initially selected: none.
+- Initially selected: `measure_temperature`, `measure_humidity`, `measure_battery`.
 - Suggested: `measure_temperature`, `measure_co2`, `measure_pressure`, `measure_humidity`, `measure_pm25`, `measure_co`, `measure_current`, `measure_gust_angle`, `measure_gust_strength`, `measure_luminance`, `measure_noise`, `measure_rain`, `measure_ultraviolet`, `measure_voltage`, `measure_water`, `measure_wind_angle`, `measure_wind_strength`, `measure_battery`, `meter_power`, `meter_gas`, `meter_water`, `meter_rain`, `measure_power`, `alarm_motion`, `alarm_contact`.
 
 ### lock
@@ -128,7 +128,66 @@ These are the app's class-specific pairing suggestions. Homey's available classe
 
 ### speaker
 
-- Initially selected: `button`.
+- Initially selected: `speaker_playing`, `volume_set`, `volume_mute`.
 - Suggested: `button`, `volume_set`, `volume_mute`, `volume_up`, `volume_down`, `speaker_playing`, `speaker_next`, `speaker_prev`, `speaker_shuffle`, `speaker_repeat`, `speaker_artist`, `speaker_album`, `speaker_track`, `speaker_duration`, `speaker_position`.
+
+## Additional current presets
+
+The following classes and initially selected capabilities are available in the current pairing implementation:
+
+| Class | Initially selected |
+| --- | --- |
+| Air conditioner | `onoff`, `target_temperature`, `measure_temperature` |
+| Air fryer | `onoff`, `target_temperature`, `progress` |
+| Air purifier | `onoff`, `fan_speed`, `measure_aqi` |
+| Air treatment | `onoff`, `fan_mode`, `measure_humidity` |
+| Battery | `measure_battery`, `battery_charging_state` |
+| Bicycle | `locked`, `measure_battery` |
+| Boiler | `onoff`, `target_temperature`, `measure_temperature` |
+| Bridge | `onoff`, `alarm_connectivity` |
+| Car | `locked`, `measure_battery`, `ev_charging_state` |
+| Cooktop | `onoff`, `target_temperature`, `cooking_time` |
+| Dehumidifier | `onoff`, `target_humidity`, `measure_humidity` |
+| Diffuser | `onoff`, `fan_speed` |
+| Dishwasher | `onoff`, `dishwasher_program`, `progress` |
+| Dryer | `onoff`, `laundry_dryer_dryness`, `progress` |
+| EV charger | `onoff`, `evcharger_charging`, `evcharger_charging_state` |
+| Faucet | `onoff`, `valve_position`, `alarm_water` |
+| Fireplace | `onoff`, `dim` |
+| Freezer | `onoff`, `target_temperature`, `measure_temperature` |
+| Fridge | `onoff`, `target_temperature`, `measure_temperature` |
+| Fridge and freezer | `onoff`, `target_temperature`, `measure_temperature` |
+| Fryer | `onoff`, `target_temperature`, `progress` |
+| Game console | `onoff` |
+| Garage door | `garagedoor_closed` |
+| Grill | `onoff`, `target_temperature`, `measure_temperature` |
+| Heat pump | `onoff`, `target_temperature`, `measure_temperature` |
+| Hood | `onoff`, `fan_speed`, `light_mode` |
+| Humidifier | `onoff`, `target_humidity`, `measure_humidity` |
+| Lawn mower | `mower_state`, `operational_state`, `measure_battery` |
+| Media player | `onoff`, `speaker_playing`, `volume_set` |
+| Microwave | `onoff`, `cooking_time`, `operational_state` |
+| Mop | `onoff`, `vacuumcleaner_state`, `measure_battery` |
+| Multicooker | `onoff`, `target_temperature`, `cooking_time` |
+| Network router | `onoff`, `alarm_connectivity`, `measure_signal_strength` |
+| Oven | `onoff`, `oven_mode`, `target_temperature` |
+| Oven and microwave | `onoff`, `oven_mode`, `target_temperature` |
+| Other | `onoff`, `button` |
+| Pet feeder | `onoff`, `operational_state`, `alarm_tank_empty` |
+| Radiator | `onoff`, `target_temperature`, `measure_temperature` |
+| Scooter | `onoff`, `locked`, `measure_battery` |
+| Service | `onoff`, `operational_state` |
+| Set-top box | `onoff`, `speaker_playing`, `volume_set` |
+| Shutter blinds | `windowcoverings_state`, `windowcoverings_set` |
+| Siren | `onoff`, `alarm_generic` |
+| Smoke alarm | `alarm_smoke`, `alarm_battery` |
+| Sprinkler | `onoff`, `operational_state`, `progress` |
+| Vehicle | `locked`, `measure_battery`, `ev_charging_state` |
+| Washer | `onoff`, `laundry_washer_program`, `progress` |
+| Washer and dryer | `onoff`, `laundry_washer_program`, `progress` |
+| Water heater | `onoff`, `target_temperature`, `measure_temperature` |
+| Water purifier | `onoff`, `measure_water`, `alarm_water` |
+| Water valve | `onoff`, `valve_position`, `alarm_water` |
+| Pump | `onoff`, `pump_mode`, `operational_state` |
 
 [Return to Device](Device) · [Sensor example](Examples#copy-a-temperature)

@@ -22,6 +22,10 @@ measure_temperature
 3. In **Value**, insert the real sensor's temperature token. Alternatively choose the autocomplete version and select `measure_temperature` from its sensor list.
 4. Save the Flow and cause a real reading change, or use a suitable test trigger with a numeric value such as `21.5`. Open **Room copy**: its measured temperature should reflect that value.
 
+![The live HP2023 Virtual Devices section](images/device-sensor-fixture.png)
+
+*The HP2023 Virtual Devices section shows the Sensor fixture with a 21.5 °C temperature value.*
+
 The Sensor field is a capability ID, not a sensor name or a token. The Value field receives the real reading token. Check both device selection and compatible units. If the Flow fails, check [Troubleshooting](Troubleshooting#sensor-value-does-not-update). Based on the [community tutorial by Rocodamelshekima](https://community.homey.app/t/howto-set-a-value-to-a-virtual-device/45883); its old screenshots and wording may differ.
 
 One [outside discussion](https://community.homey.app/t/vthermo-smart-implant-ds18b20/73980/2) suggests this pattern for adapting a temperature sensor for another app. Whether that other app recognizes the virtual device is not established by this app's source; test the integration rather than assuming it will work.

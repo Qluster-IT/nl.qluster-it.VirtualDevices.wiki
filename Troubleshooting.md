@@ -27,6 +27,6 @@ The virtual state alone does not control hardware. Add explicit actions for your
 
 ## Missing control or integration
 
-Check the selected class and capabilities and the Homey version. Available options come from Homey's library. External integrations may only expose certain classes or capabilities; rediscover the device in the other service and consult its current documentation. Old forum posts about voice-assistant compatibility are historical, not a guarantee.
+Check the selected class and capabilities and the Homey version. Available options come from Homey's library. External integrations may only expose certain classes or capabilities; rediscover the device in the other service and consult its current documentation. Old forum posts about voice-assistant compatibility do not guarantee current behavior.
 
 Need more help? Include the Homey version, app version, device class, selected capabilities, the Flow cards and the exact error in the [community topic](https://community.homey.app/t/virtual-devices/1723) or [issue tracker](https://github.com/Qluster-IT/nl.qluster-it.VirtualDevices/issues). Do not share private information.

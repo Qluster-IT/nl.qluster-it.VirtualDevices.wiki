@@ -4,6 +4,10 @@
 
 These are the app's active cards. Homey may also offer standard cards for a device's selected capabilities; those are provided by Homey.
 
+![The HP2023 Flows page](images/flows-overview.png)
+
+*The app folders in the Flows screen provide access to Virtual Devices cards and examples.*
+
 ## App flowcards
 
 ### Triggers
@@ -32,6 +36,10 @@ These are the app's active cards. Homey may also offer standard cards for a devi
 | --- | --- |
 | [Set a virtual sensor value (text)](Device-Flowcards-Actions-set-sensor-value) | Set a capability using its typed ID. |
 | [Set a virtual sensor value (select)](Device-Flowcards-Actions-set-sensor-value-oc) | Set a capability selected from the device list. |
+| [Set album art from image tag](Device-Flowcards-Actions-set-album-image-token) | Copy album art from an image Flow token to a Speaker. |
+| [Set album art from URL](Device-Flowcards-Actions-set-album-image-url) | Download and set album art from an HTTP or HTTPS URL. |
+| [Set camera image from image tag](Device-Flowcards-Actions-set-camera-image-token) | Copy a camera or doorbell image from an image Flow token. |
+| [Set camera image from URL](Device-Flowcards-Actions-set-camera-image-url) | Download and set a camera or doorbell image from a URL. |
 
 ### Mode
 
