@@ -2,9 +2,9 @@
 
 [Home](Home) > [Devices](Devices) > Device
 
-![Select one or more capabilities for a virtual Sensor](images/device-pairing-capabilities.png)
+![Sensor capabilities with Temperature and Humidity selected and Previous and Next buttons visible](images/device-pairing-capabilities-current.png)
 
-*Temperature and Humidity are selected on the Sensor capabilities screen. Scroll to see the remaining choices.*
+*Temperature and Humidity are selected; use **Next** to review their options.*
 
 ## Contents
 
@@ -60,6 +60,10 @@ See the complete [class suggestions and defaults](Device-capability-presets). Th
 Expand a selected capability to give it a name. Numeric capabilities also offer minimum, maximum, step and decimals. Leave a field empty to use Homey's default. For newly selected temperature capabilities, `target_temperature` starts with minimum **12**, maximum **32** and step **0.5**; `measure_temperature` starts with **1** decimal. Choose values suitable for the capability and check the result after pairing. Homey's own validation and display behavior still apply.
 
 See [Device settings](Device-Settings) for Energy, camera and Repair options.
+
+![Temperature capability options with Previous and Add Device buttons visible](images/device-capability-options-current.png)
+
+*Leave a range field empty to use Homey's default. The Sensor's Temperature panel also shows the decimal setting.*
 
 ## Edit a Device
 

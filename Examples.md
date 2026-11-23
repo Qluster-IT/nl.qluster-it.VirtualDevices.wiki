@@ -35,6 +35,11 @@ One [outside discussion](https://community.homey.app/t/vthermo-smart-implant-ds1
 Add a Mode named **Holiday** and a light already working in Homey.
 
 1. Create a Flow with **When: Holiday — Mode is on**.
+
+![The Mode is on trigger card for a virtual Mode fixture](images/example-holiday-mode-trigger-current.png)
+
+*Select this trigger for the Mode you want to use as the holiday switch.*
+
 2. Add **Then: turn the chosen light off** using that light's own action.
 3. Save, turn Holiday off, then turn it on using the device control. The light should turn off.
 4. For a separate scheduled Flow, use Homey's standard on/off condition on Holiday when available to decide whether that Flow should proceed.
@@ -43,6 +48,10 @@ The app's **Set mode on, no trigger** action intentionally does not fire the cus
 
 ## Connect a virtual switch
 
-Add a **Device** with `onoff`, named **Test switch**, and a real light. Make a Flow with **When: Test switch — Pressed / changed**. Add the standard device condition checking that Test switch is on, then the real light's **turn on** action. Switch Test switch off and then on; the light should turn on. A separate Flow can check for off and turn the light off. This explicit condition matters because the custom trigger covers changes in either direction and other selected capabilities.
+Add a **Device** with `onoff`, named **Test switch**, and a light device to control. A second virtual **Light** is useful for a no-hardware test. Make a Flow with **When: Test switch — Pressed / changed**. Add the standard device condition checking that Test switch is on, then the chosen light's **turn on** action. Switch Test switch off and then on; the light should turn on. A separate Flow can check for off and turn the light off. This explicit condition matters because the custom trigger covers changes in either direction and other selected capabilities.
+
+![The Turn on action card for the Virtual Devices Light fixture](images/example-switch-turn-on-current.png)
+
+*This card targets a virtual Light fixture. Select the corresponding action for the light you choose.*
 
 Next: [all Flow cards](Flows) or [troubleshooting](Troubleshooting).
