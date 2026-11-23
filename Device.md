@@ -22,9 +22,9 @@
 3. Review the suggested capabilities and the additional list. Select the values and controls you need; deselect those you do not.
 4. Select **Next**. Review capability, Energy and camera options where applicable, then select **Add Device**. Open the device to check its controls.
 
-![The Device pairing name screen](images/device-pairing-connect.png)
+![The Device pairing name step with its Next button](images/device-pairing-name-current.png)
 
-*Enter a name and select Continue to choose an icon.*
+*Enter a clear name, then select **Next** to continue.*
 
 The SVG upload screen limits the encoded image to about 1,048,000 characters. Use a simple SVG and avoid personal information in it. The icon is decorative: it does not change the device's behavior.
 

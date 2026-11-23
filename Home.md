@@ -2,6 +2,10 @@
 
 Make a Homey device that represents a switch, a sensor value, or a mode without buying another piece of hardware. A virtual device stores a state in Homey; it does not operate a real device until you connect it with a Flow.
 
+![Homey's Virtual Devices zone with fixture device tiles and example readings](images/home-virtual-devices-current.png)
+
+*The Virtual Devices zone groups virtual examples; the tiles show their current virtual states.*
+
 ## I want to…
 
 | Task | Start here |
